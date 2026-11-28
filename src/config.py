@@ -1,0 +1,44 @@
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+POSITIVE_DIR = Path(r"D:/PI/OpenCVApplication-VS2022_OCV460_basic/TrainingData/positive")
+NEGATIVE_DIR = Path(r"D:/PI/OpenCVApplication-VS2022_OCV460_basic/TrainingData/negative")
+
+MODELS_DIR = PROJECT_ROOT / "models"
+OUTPUT_DIR = PROJECT_ROOT / "output"
+TEST_DIR = PROJECT_ROOT / "test_images"
+
+SVM_MODEL_PATH = MODELS_DIR / "plate_svm.joblib"
+
+
+HOG_WIN_SIZE = (128, 32)
+HOG_BLOCK_SIZE = (16, 16)
+HOG_BLOCK_STRIDE = (8, 8)
+HOG_CELL_SIZE = (8, 8)
+HOG_NBINS = 9
+
+
+GAUSS_KERNEL = (5, 5)
+SOBEL_KERNEL = 3
+
+MORPH_KERNEL_WIDTHS = (13, 19, 27)
+MORPH_KERNEL_HEIGHT = 5
+MORPH_OPEN_KERNEL = (7, 3)
+DEBUG_MORPH_WIDTH = 19
+BIN_THRESH_OTSU = True
+
+
+MIN_PLATE_AREA = 800
+MAX_PLATE_AREA = 80_000
+MIN_ASPECT = 2.0
+MAX_ASPECT = 9.0
+MIN_WIDTH = 60
+MIN_HEIGHT = 15
+
+
+MIN_PRIMARY_SCORE = 0.4
+SVM_SCORE_THRESHOLD = 1.0
+
+
+NMS_IOU_THRESHOLD = 0.3
